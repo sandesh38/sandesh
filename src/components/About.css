@@ -1,0 +1,25 @@
+.about {
+  min-height: 10vh; /* ensures it covers full screen height */
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px;
+}
+
+.about-content {
+  max-width: 800px;
+  text-align: center;
+}
+
+.about h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.about p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  color: #555;
+}
